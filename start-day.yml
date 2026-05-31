@@ -1,0 +1,18 @@
+name: dev
+
+windows:
+  - editor:
+      root: "~/workspace"
+      panes:
+        - nvim .
+  - repo:
+      root: "~/workspace"
+      layout: even-horizontal
+      panes:
+        -
+        -
+  - journal:
+      root: "~/journal"
+      panes:
+        -
+  - scratch:
